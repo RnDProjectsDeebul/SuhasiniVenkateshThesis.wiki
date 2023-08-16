@@ -1,16 +1,22 @@
 ## Topic: Combined Speaker Diarization and Recognition with Attention-based Segmentation [Not finalized yet]
 
-### Overall Research goals
+This research focuses on combining speaker diarization with speaker recognition, such that the final output not only contains the speech boundaries of individual speakers but also the actual speaker name. 
+
+The main idea of this research is two folds:
+1. Employ attention-based speaker segmentation, eliminate the traditional clustering module of the speaker diarization task, and then directly replace it with the speaker recognition module. 
+2. Implement a transformer-based few-shot learning for speaker recognition such that the model is capable to learn with limited audio data for each speaker.
+
+### Workpackage
 
 **R1** Create a dataset for combined speaker diarization and speaker recognition
 
-**R2** Research on transformer-based speaker change detection module
+**R2** Implement a transformer-based speaker change detection module and train on the simulated dataset
 
-**R3** Research on transformer-based few-shot recognition
+**R3** Implement a transformer-based few-shot recognition and train on the VoxCeleb dataset
 
-**R4** Combine the above modules to create a speaker-recognized diarization module
+**R4** Inference of speaker-recognized diarization by sequentially combining the above modules
 
-**R5** Evaluate the combined module
+**R5** Evaluate the combined speaker diarization and recognition
 
 ---------------------------------------------------------------------------------------------------------------------
 
