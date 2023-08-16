@@ -1,4 +1,4 @@
-## Topic: Combined Speaker Diarization and Recognition with Attention-based Segmentation
+## Topic: Combined Speaker Diarization and Recognition with Attention-based Segmentation [Not finalized yet]
 
 ### Overall Research goals
 
@@ -21,7 +21,7 @@
 #### September 15th 2023
 
 1. ![10%](https://progress-bar.dev/10) Finalize the model architectures to be used for both speaker change detection and speaker recognition modules
-2. ![10%](https://progress-bar.dev/10) Write a Project Proposal 
+2. ![10%](https://progress-bar.dev/10) Write a Project Proposal with a suitable title 
 3. ![0%](https://progress-bar.dev/0) Meet up with professors and get the final approval
 4. ![0%](https://progress-bar.dev/0) Create a dataset of at least 25hours for a combined speaker diarization task and recognition task with manual annotation (Using Youtube Audio)
 5. ![90%](https://progress-bar.dev/90) Implement speech mixture algorithm for diarization dataset simulation
