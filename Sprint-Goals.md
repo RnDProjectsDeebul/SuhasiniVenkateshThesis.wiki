@@ -91,7 +91,7 @@ The main idea of this research is to address the above deficits by proposing the
 #### September 15th 2023
 
 1. ![100%](https://progress-bar.dev/100) Finalize the model architectures to be used for both speaker change detection and speaker recognition modules
-2. ![90%](https://progress-bar.dev/90) Write a Project Proposal with a suitable title 
+2. ![75%](https://progress-bar.dev/75) Write a Project Proposal with a suitable title 
 3. ![0%](https://progress-bar.dev/0) Meet up with professors and get the final approval
 4. ![100%](https://progress-bar.dev/100) Create a dataset of at least 25hours for a combined speaker diarization task and recognition task with manual annotation (Using YouTube Audio)
 5. ![100%](https://progress-bar.dev/100) Implement speech mixture algorithm for diarization dataset simulation
