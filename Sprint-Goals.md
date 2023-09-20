@@ -26,9 +26,9 @@ The main idea of this research is two folds:
 
 #### September 15th 2023
 
-1. ![10%](https://progress-bar.dev/10) Finalize the model architectures to be used for both speaker change detection and speaker recognition modules
-2. ![10%](https://progress-bar.dev/10) Write a Project Proposal with a suitable title 
+1. ![100%](https://progress-bar.dev/10) Finalize the model architectures to be used for both speaker change detection and speaker recognition modules
+2. ![90%](https://progress-bar.dev/10) Write a Project Proposal with a suitable title 
 3. ![0%](https://progress-bar.dev/0) Meet up with professors and get the final approval
-4. ![60%](https://progress-bar.dev/60) Create a dataset of at least 25hours for a combined speaker diarization task and recognition task with manual annotation (Using Youtube Audio)
+4. ![100%](https://progress-bar.dev/60) Create a dataset of at least 25hours for a combined speaker diarization task and recognition task with manual annotation (Using Youtube Audio)
 5. ![100%](https://progress-bar.dev/100) Implement speech mixture algorithm for diarization dataset simulation
 6. ![100%](https://progress-bar.dev/0) Generate a simulated dataset for the speaker diarization task using the VoxCeleb dataset
