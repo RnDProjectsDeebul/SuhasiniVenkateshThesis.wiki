@@ -1,10 +1,12 @@
 ## Topic: Combined Speaker Diarization and Recognition with Attention-based Segmentation [Not finalized yet]
 
+Speaker diarization and speaker recognition are two important speech-processing technologies with complementary strengths that can be combined to enable powerful new applications. Speaker diarization aims to segment an audio recording into homogeneous segments according to the identity of the speaker, while speaker recognition aims to verify or identify the identity of a speaker from their voice. Individually, these technologies have limitations that can be addressed by combining them.
+
 This research focuses on combining speaker diarization with speaker recognition, such that the final output not only contains the speech boundaries of individual speakers but also the actual speaker name. 
 
-The main idea of this research is two folds:
+The main idea of this research are two folds:
 1. Employ attention-based speaker segmentation, eliminate the traditional clustering module of the speaker diarization task, and then directly replace it with the speaker recognition module. 
-2. Implement a transformer-based few-shot learning for speaker recognition such that the model is capable to learn with limited audio data for each speaker.
+2. Implement a transformer-based few-shot learning for speaker recognition such that the model is capable of learning with limited audio data for each speaker.
 
 ### Workpackage
 
@@ -29,6 +31,6 @@ The main idea of this research is two folds:
 1. ![100%](https://progress-bar.dev/10) Finalize the model architectures to be used for both speaker change detection and speaker recognition modules
 2. ![90%](https://progress-bar.dev/10) Write a Project Proposal with a suitable title 
 3. ![0%](https://progress-bar.dev/0) Meet up with professors and get the final approval
-4. ![100%](https://progress-bar.dev/60) Create a dataset of at least 25hours for a combined speaker diarization task and recognition task with manual annotation (Using Youtube Audio)
+4. ![100%](https://progress-bar.dev/60) Create a dataset of at least 25hours for a combined speaker diarization task and recognition task with manual annotation (Using YouTube Audio)
 5. ![100%](https://progress-bar.dev/100) Implement speech mixture algorithm for diarization dataset simulation
 6. ![100%](https://progress-bar.dev/0) Generate a simulated dataset for the speaker diarization task using the VoxCeleb dataset
