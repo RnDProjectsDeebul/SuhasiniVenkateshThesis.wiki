@@ -2,6 +2,13 @@
 
 Speaker diarization and speaker recognition are two important speech-processing technologies with complementary strengths that can be combined to enable powerful new applications. Speaker diarization aims to segment an audio recording into homogeneous segments according to the identity of the speaker, while speaker recognition aims to verify or identify the identity of a speaker from their voice. Individually, these technologies have limitations that can be addressed by combining them.
 
+**Speaker diarization**
+
+Speaker diarization, also known as speaker segmentation or speaker clustering, refers to the process of partitioning an input audio stream into homogeneous segments according to the identity of the speaker. The goal is to answer the question “who spoke when” without having any prior knowledge about the speakers.
+
+![image](https://github.com/RnDProjectsDeebul/SuhasiniVenkateshThesis/assets/62026329/0617ebf1-47ca-44ff-90c7-8babb240e7dc)
+
+
 This research focuses on combining speaker diarization with speaker recognition, such that the final output not only contains the speech boundaries of individual speakers but also the actual speaker name. 
 
 The main idea of this research are two folds:
