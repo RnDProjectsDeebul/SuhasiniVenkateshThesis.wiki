@@ -34,12 +34,41 @@ Modern speaker recognition systems extract speaker embeddings using neural netwo
 
 Unlike speaker diarization, speaker recognition requires extensive labeled training data with multiple samples per enrolled speaker. However, a key advantage is that recognized speaker identities correspond to real names and profiles.
 
+In my previous R&D project, the speaker diarization and recognition module were combined as shown in the below figure
+
+![image](https://github.com/RnDProjectsDeebul/SuhasiniVenkateshThesis/assets/62026329/a3b672a9-e1d2-4e5b-8d49-00271e6476cc)
+
+The pipeline works by first passing the audio through the speaker diarization module to extract time boundaries and generic speaker labels for each speaker turn. These time boundaries are then used to create speaker embeddings, which are passed to the pre-trained speaker recognition module to predict speaker names. If a new speaker is encountered, the model will label them as unknown. After obtaining speaker predictions from the speaker recognition module which is based on few-shot learning, they are integrated with the diarization output to generate an rttm file that includes the time boundaries and corresponding speaker names.
+
+The proposed model is also flexible enough to accommodate new speakers based on user feedback. For instance, if the final output contains an unknown speaker who has multiple speech turns with at least 30 seconds of data altogether, a user who recognizes the speaker can update their name. This user feedback is used by the speaker recognition module to retrain itself with the existing time boundaries and new speaker name information, allowing the model to easily learn new speakers. 
+
+But there are a few deficits in the above approach:
+
+1. Since the speaker recognition dataset I used in the R&D project was pretty small (approx. 400 speakers), there is a high probability that the few-shot recognition module is overfitting. If we intend to scale the model then the accuracy might drop since we are using the limited data samples of each speaker.
+
+2. Since there was limited data to perform the joint speaker diarization and speaker recognition, we used a few existing state-of-the-art diarization methodologies to infer the diarization output instead of training the model on our dataset.
+
+3. The errors made in speaker diarization were propagated to the subsequent speaker recognition step, leading to compounding inaccuracies.
 
 This research focuses on combining speaker diarization with speaker recognition, such that the final output not only contains the speech boundaries of individual speakers but also the actual speaker name. 
 
-The main idea of this research are two folds:
-1. Employ attention-based speaker segmentation, eliminate the traditional clustering module of the speaker diarization task, and then directly replace it with the speaker recognition module. 
-2. Implement a transformer-based few-shot learning for speaker recognition such that the model is capable of learning with limited audio data for each speaker.
+The main idea of this research is to address the above deficits by proposing the below solutions:
+
+1. Implement a speech mixture algorithm to simulate a dataset to train and evaluate a joint speaker diarization and speaker recognition module.
+
+2. Employ attention-based speaker segmentation, eliminate the traditional clustering module of the speaker diarization task, and then directly replace it with the speaker recognition module.
+ 
+3. Implement a transformer-based few-shot learning for speaker recognition such that the model is capable of learning with limited audio data for each speaker.
+
+### Research Questions
+
+**RQ1** Are there any datasets to evaluate the combined speaker diarization and recognition task? How to simulate the required dataset?
+
+**RQ2** How to employ attention-based speaker segmentation, eliminate the traditional clustering module of the speaker diarization task, and then directly replace it with the speaker recognition module?
+
+**RQ3** How to implement a speaker recognition model to learn the speaker representations with limited data?
+
+**RQ4** How to improve the: scalability and adaptability of the joint diarization and recognition model?
 
 ### Workpackage
 
