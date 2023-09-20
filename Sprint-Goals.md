@@ -1,4 +1,4 @@
-## Topic: Attention-based Diarized Speaker Recognition
+## Topic: Attention-based Joint Speaker Diarization and Recognition
 
 Speaker diarization and speaker recognition are two important speech-processing technologies with complementary strengths that can be combined to enable powerful new applications. Speaker diarization aims to segment an audio recording into homogeneous segments according to the identity of the speaker, while speaker recognition aims to verify or identify the identity of a speaker from their voice. Individually, these technologies have limitations that can be addressed by combining them.
 
